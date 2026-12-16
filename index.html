@@ -13,7 +13,19 @@
 
 <body>
 
-    <div class="layout">
+    <nav class="topnav">
+        <div class="topnav-inner">
+            <a class="brand" href="#top">Taegyeong Lee</a>
+            <div class="topnav-links">
+                <a href="#about">About</a>
+                <a href="#publications">Publications</a>
+                <a href="#activities">Activities</a>
+                <a href="#awards">Awards</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="layout" id="top">
 
         <aside class="side">
             <img class="photo" src="images/pic_black_crop.png" alt="Taegyeong Lee">
@@ -29,25 +41,26 @@
 
             <p class="side-label">Experience</p>
             <ul class="timeline">
-                <li class="now"><b>FairLabs</b><span>AI Engineer</span></li>
-                <li><b>Miridih</b><span>ML Engineer</span></li>
-                <li><b>FnGuide</b><span>AI Researcher</span></li>
+                <li class="now"><b>FairLabs</b><span>AI Engineer</span><em>Jul 2026 – Present</em></li>
+                <li><b>Miridih</b><span>ML Engineer</span><em>Jan 2026 – Jul 2026</em></li>
+                <li><b>FnGuide</b><span>AI Researcher</span><em>May 2025 – Jan 2026</em></li>
+                <li><b>ETRI</b><span>Research Intern</span><em>Jan 2019 – Feb 2019</em></li>
             </ul>
         </aside>
 
         <main>
-            <section class="about">
+            <section class="about" id="about">
                 <p>
-                    I'm interested in AI for finance—with a strong focus on US equities, crypto, thematic indices, and anomaly detection—as well as post-training LLMs and building agents that can reason over market data. I enjoy work that is simple yet effective and makes a real impact outside the lab.
+                    I'm interested in AI for finance, with a strong focus on US equities, crypto, thematic indices, and anomaly detection, as well as post-training LLMs and building agents that can reason over market data. I enjoy work that is simple yet effective and makes a real impact outside the lab.
                 </p>
                 <p>
                     I am currently an AI Engineer at FairLabs, working on financial data analysis and AI for finance. Previously, I worked as an ML Engineer at Miridih on post-training and AI agents, and as an AI Researcher at <a href="https://www.fnguide.com">FnGuide</a> on LLMs and RAG over financial data. I earned my Master's degree from UNIST AIGS, interned at <a href="https://www.etri.re.kr/intro.html">ETRI</a>, and completed <a href="https://www.swmaestro.org/sw/main/main.do">Software Maestro (8th)</a>. I also served as a software developer in the <a href="https://www.army.mil.kr/sites/army/index.do">Promotion Data Management Division</a> at the Republic of Korea Army Headquarters. I hold a Bachelor of Computer Engineering from Pukyong National University.
                 </p>
             </section>
 
-            <section>
+            <section id="publications">
                 <h2>Publications</h2>
-                <div class="papers">
+                <div class="papers" id="pub-list">
             <article class="paper">
                 <div>
                     <p class="venue">EMNLP 2026 · Industry Track</p>
@@ -83,7 +96,7 @@
                     <p class="venue">ACL 2025 Workshop · WOAH</p>
                     <h3><a href="https://arxiv.org/abs/2506.12299">QGuard: Question-based Zero-shot Guard for Multi-modal LLM Safety</a></h3>
                     <p class="authors"><b>Taegyeong Lee</b>, Jeonghwa Yoo, Hyoungseo Cho, Soo Yong Kim, Yunho Maeng</p>
-                    <p class="tldr">Blocks harmful prompts, including multi-modal ones, by asking the model guard questions — zero-shot, with no extra training.</p>
+                    <p class="tldr">Blocks harmful prompts, including multi-modal ones, by asking the model guard questions in a zero-shot manner, with no extra training.</p>
                     <div class="links">
                         <a href="https://arxiv.org/abs/2506.12299">arXiv</a>
                         <a href="https://github.com/taegyeong-lee/QGuard-Question-based-Zero-shot-Guard-for-Multi-modal-LLM-Safety">Code</a>
@@ -132,17 +145,47 @@
                 </div>
             </article>
                 </div>
+                <nav class="pager" id="pub-pager" aria-label="Publications pages"></nav>
             </section>
 
-            <section>
-                <h2>Academic Activities &amp; Awards</h2>
-                <div class="card">
-                <div class="item row"><span class="year">President</span><p>FinStart</p></div>
-                <div class="item row"><span class="year">Reviewer</span><p>ICLR 2024–2027, ICML 2027, NeurIPS 2026, CVPR 2026</p></div>
-                <div class="item row"><span class="year">2022</span><p>Excellent Paper Award, Korea Multimedia Society</p></div>
-                <div class="item row"><span class="year">2021</span><p>Grand Prize, AI Capstone Design Competition, KMMS Fall Conference</p></div>
-                <div class="item row"><span class="year">2017</span><p>Grand Prize, Pukyong National University Samsung SST/SW Contest</p></div>
-                <div class="item row"><span class="year">Club</span><p>Best Club Award, MCS Club, Pukyong National University</p></div>
+            <section id="activities">
+                <h2>Academic Activities</h2>
+                <div class="papers">
+                <article class="paper">
+                    <p class="venue">President</p>
+                    <h3><a href="https://finstart.kr">FinStart Global</a></h3>
+                    <p class="authors">AI in Finance &amp; Quant Study Community</p>
+                </article>
+                <article class="paper">
+                    <p class="venue">Reviewer</p>
+                    <h3>ICLR 2024–2027 · ICML 2027 · NeurIPS 2026 · CVPR 2026</h3>
+                </article>
+                </div>
+            </section>
+
+            <section id="awards">
+                <h2>Awards</h2>
+                <div class="papers">
+                <article class="paper">
+                    <p class="venue">2022</p>
+                    <h3>Excellent Paper Award</h3>
+                    <p class="authors">Korea Multimedia Society</p>
+                </article>
+                <article class="paper">
+                    <p class="venue">2021</p>
+                    <h3>Grand Prize, AI Capstone Design Competition</h3>
+                    <p class="authors">Korea Multimedia Society Fall Conference</p>
+                </article>
+                <article class="paper">
+                    <p class="venue">2017</p>
+                    <h3>Grand Prize, Samsung SST/SW Contest</h3>
+                    <p class="authors">Pukyong National University</p>
+                </article>
+                <article class="paper">
+                    <p class="venue">Club</p>
+                    <h3>Best Club Award</h3>
+                    <p class="authors">MCS Club, Pukyong National University</p>
+                </article>
                 </div>
             </section>
 
@@ -150,6 +193,41 @@
         </main>
     </div>
 
+    <script>
+        (function () {
+            const perPage = 4;
+            const items = Array.from(document.querySelectorAll('#pub-list > .paper'));
+            const pager = document.getElementById('pub-pager');
+            const pages = Math.ceil(items.length / perPage);
+            if (pages < 2) return;
+            let current = 1;
+
+            function render() {
+                items.forEach((el, i) => {
+                    el.hidden = Math.floor(i / perPage) + 1 !== current;
+                });
+                pager.innerHTML = '';
+                const btn = (label, page, opts = {}) => {
+                    const b = document.createElement('button');
+                    b.type = 'button';
+                    b.textContent = label;
+                    if (opts.active) b.setAttribute('aria-current', 'page');
+                    if (opts.disabled) b.disabled = true;
+                    if (opts.aria) b.setAttribute('aria-label', opts.aria);
+                    b.addEventListener('click', () => {
+                        current = page;
+                        render();
+                        document.getElementById('publications').scrollIntoView({ behavior: 'smooth' });
+                    });
+                    pager.appendChild(b);
+                };
+                btn('‹', current - 1, { disabled: current === 1, aria: 'Previous page' });
+                for (let p = 1; p <= pages; p++) btn(String(p), p, { active: p === current });
+                btn('›', current + 1, { disabled: current === pages, aria: 'Next page' });
+            }
+            render();
+        })();
+    </script>
 </body>
 
 </html>
