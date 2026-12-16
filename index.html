@@ -6,242 +6,148 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Taegyeong Lee</title>
     <meta name="author" content="Taegyeong Lee">
-    <meta name="description" content="AI Researcher - Generative AI, LLMs, RAG">
+    <meta name="description" content="AI Engineer - AI for Finance, LLM Post-training, Agents">
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="stylesheet.css">
 </head>
 
 <body>
 
-    <!-- Hero -->
-    <div class="container">
-        <section class="hero">
-            <div class="hero-top">
-                <div class="hero-photo">
-                    <img src="images/pic_black_crop.png" alt="Taegyeong Lee">
-                </div>
-                <div class="hero-intro">
-                    <h1 class="hero-name">Taegyeong Lee</h1>
-                    <p class="hero-tagline">AI Researcher · Generative AI, LLMs, RAG</p>
-                </div>
-            </div>
-            <p class="hero-bio">
-                I'm passionate about novel research that explores generating images or videos from audio and text — integrating various modalities. I enjoy conducting research that is <b>simple yet effective</b>, leveraging multimodal and generative models to make a strong impact in the real world.
-            </p>
-            <p class="hero-bio">
-                Currently working as an AI researcher on the <a href="https://www.fnguide.com">FnGuide Inc</a>, focusing on LLMs and RAG. Previously, I earned my Master's degree from UNIST AIGS. I interned at <a href="https://www.etri.re.kr/intro.html">ETRI</a> and completed the <a href="https://www.swmaestro.org/sw/main/main.do">Software Maestro 8th</a>. I also served as a software developer in the <a href="https://www.army.mil.kr/sites/army/index.do">Promotion Data Management Division</a> at the Republic of Korea Army Headquarters. I hold a Bachelor of Computer Engineering from Pukyong National University.
-            </p>
-            <div class="hero-links">
-                <a href="mailto:taegyeong.leaf@gmail.com">Email</a>
+    <div class="layout">
+
+        <aside class="side">
+            <img class="photo" src="images/pic_black_crop.png" alt="Taegyeong Lee">
+            <h1>Taegyeong Lee</h1>
+            <p class="role">AI Engineer at FairLabs</p>
+            <p class="focus">AI for Finance · LLMs · Agents</p>
+
+            <div class="side-links">
+                <a class="primary" href="mailto:taegyeong.leaf@gmail.com">Email</a>
                 <a href="https://scholar.google.co.kr/citations?hl=en&user=pwYBFWQAAAAJ">Scholar</a>
-                <a href="https://github.com/taegyeong-lee/">Github</a>
-            </div>
-        </section>
-
-        <div class="divider"></div>
-
-        <!-- Research -->
-        <section class="section">
-            <h2 class="section-title">Research</h2>
-            <p class="research-interests">
-                My current primary research interests include <b>Generative AI</b>, <b>LLMs</b>, and <b>RAG</b>.
-            </p>
-
-            <!-- Paper 1: DEO -->
-            <div class="paper-card">
-                <div class="paper-thumb">
-                    <img src="images/under.png" alt="DEO">
-                </div>
-                <div class="paper-content">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/pdf/2603.09185">DEO: Training-Free Direct Embedding Optimization for Negation-Aware Retrieval</a>
-                    </div>
-                    <div class="paper-authors">
-                        <strong>Taegyeong Lee</strong><sup>*</sup>,
-                        Jiwon Park<sup>*</sup>,
-                        Seunghyun Hwang<sup>*</sup>,
-                        JooYoung Jang<sup>&dagger;</sup>
-                    </div>
-                    <div class="paper-venue">Underreview</div>
-                    <div class="paper-links">
-                        <a href="https://arxiv.org/pdf/2603.09185">arXiv</a>
-                    </div>
-                    <p class="paper-desc">
-                        We propose DEO, a fine-tuning-free method that optimizes embeddings for negation-aware retrieval, improving performance across text and multimodal tasks.
-                    </p>
-                </div>
+                <a href="https://github.com/taegyeong-lee/">GitHub</a>
             </div>
 
-            <!-- Paper 2: Financial Charts -->
-            <div class="paper-card">
-                <div class="paper-thumb">
-                    <img src="images/gt_sample.png" alt="Financial Charts">
+            <p class="side-label">Experience</p>
+            <ul class="timeline">
+                <li class="now"><b>FairLabs</b><span>AI Engineer</span></li>
+                <li><b>Miridih</b><span>ML Engineer</span></li>
+                <li><b>FnGuide</b><span>AI Researcher</span></li>
+            </ul>
+        </aside>
+
+        <main>
+            <section class="about">
+                <p>
+                    I'm interested in AI for finance—with a strong focus on US equities, crypto, thematic indices, and anomaly detection—as well as post-training LLMs and building agents that can reason over market data. I enjoy work that is simple yet effective and makes a real impact outside the lab.
+                </p>
+                <p>
+                    I am currently an AI Engineer at FairLabs, working on financial data analysis and AI for finance. Previously, I worked as an ML Engineer at Miridih on post-training and AI agents, and as an AI Researcher at <a href="https://www.fnguide.com">FnGuide</a> on LLMs and RAG over financial data. I earned my Master's degree from UNIST AIGS, interned at <a href="https://www.etri.re.kr/intro.html">ETRI</a>, and completed <a href="https://www.swmaestro.org/sw/main/main.do">Software Maestro (8th)</a>. I also served as a software developer in the <a href="https://www.army.mil.kr/sites/army/index.do">Promotion Data Management Division</a> at the Republic of Korea Army Headquarters. I hold a Bachelor of Computer Engineering from Pukyong National University.
+                </p>
+            </section>
+
+            <section>
+                <h2>Publications</h2>
+                <div class="papers">
+            <article class="paper">
+                <div>
+                    <p class="venue">EMNLP 2026 · Industry Track</p>
+                    <h3><a href="https://arxiv.org/abs/2608.24103">ACE: A Self-Correcting Agentic Canvas Editor for Multi-Slide Presentation Automation</a></h3>
+                    <p class="authors">JooYoung Jang, <b>Taegyeong Lee</b>, Jihyeon Park, Nojun Kwak</p>
+                    <p class="tldr">An agentic editor that automates multi-slide presentation editing on a canvas and corrects its own mistakes along the way.</p>
+                    <div class="links"><a href="https://arxiv.org/abs/2608.24103">arXiv</a></div>
                 </div>
-                <div class="paper-content">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2509.02308">Exploring Diffusion Models for Generative Forecasting of Financial Charts</a>
-                    </div>
-                    <div class="paper-authors">
-                        <strong>Taegyeong Lee</strong>,
-                        Jiwon Park, Kyunga Bang, Seunghyun Hwang, Ung-Jin Jang
-                    </div>
-                    <div class="paper-venue">Preprint</div>
-                    <div class="paper-links">
-                        <a href="https://github.com/taegyeong-lee/Exploring-Diffusion-Models-for-Generative-Forecasting-of-Financial-Charts">github</a>
+            </article>
+            <article class="paper">
+                <div>
+                    <p class="venue">ACL 2026 Workshop · RAG4Report</p>
+                    <h3><a href="https://arxiv.org/abs/2603.09185">DEO: Training-Free Direct Embedding Optimization for Negation-Aware Retrieval</a></h3>
+                    <p class="authors"><b>Taegyeong Lee</b>*, Jiwon Park*, Seunghyun Hwang*, JooYoung Jang&dagger;</p>
+                    <p class="tldr">A fine-tuning-free method that optimizes embeddings directly for negation-aware retrieval, improving performance across text and multimodal tasks.</p>
+                    <div class="links"><a href="https://arxiv.org/abs/2603.09185">arXiv</a></div>
+                </div>
+            </article>
+            <article class="paper">
+                <div>
+                    <p class="venue">Preprint · 2025</p>
+                    <h3><a href="https://arxiv.org/abs/2509.02308">Exploring Diffusion Models for Generative Forecasting of Financial Charts</a></h3>
+                    <p class="authors"><b>Taegyeong Lee</b>, Jiwon Park, Kyunga Bang, Seunghyun Hwang, Ung-Jin Jang</p>
+                    <p class="tldr">Treats price time series as chart images and uses a text-to-image diffusion model to generate and evaluate the next candle pattern.</p>
+                    <div class="links">
                         <a href="https://arxiv.org/abs/2509.02308">arXiv</a>
+                        <a href="https://github.com/taegyeong-lee/Exploring-Diffusion-Models-for-Generative-Forecasting-of-Financial-Charts">Code</a>
                     </div>
-                    <p class="paper-desc">
-                        We propose a novel stock price prediction approach that treats time-series data as images and leverages text-to-image generative models to generate and evaluate future chart patterns.
-                    </p>
                 </div>
-            </div>
-
-            <!-- Paper 3: QGuard -->
-            <div class="paper-card">
-                <div class="paper-thumb">
-                    <img src="images/acl.png" alt="QGuard">
-                </div>
-                <div class="paper-content">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2506.12299">QGuard: Question-based Zero-shot Guard for Multi-modal LLM Safety</a>
-                    </div>
-                    <div class="paper-authors">
-                        <strong>Taegyeong Lee</strong>,
-                        Jeonghwa Yoo, Hyoungseo Cho, Soo Yong Kim and Yunho Maeng
-                    </div>
-                    <div class="paper-venue">ACL 2025 Workshop (The 9th Workshop on Online Abuse and Harms)</div>
-                    <div class="paper-links">
-                        <a href="https://github.com/taegyeong-lee/QGuard-Question-based-Zero-shot-Guard-for-Multi-modal-LLM-Safety">github</a>
+            </article>
+            <article class="paper">
+                <div>
+                    <p class="venue">ACL 2025 Workshop · WOAH</p>
+                    <h3><a href="https://arxiv.org/abs/2506.12299">QGuard: Question-based Zero-shot Guard for Multi-modal LLM Safety</a></h3>
+                    <p class="authors"><b>Taegyeong Lee</b>, Jeonghwa Yoo, Hyoungseo Cho, Soo Yong Kim, Yunho Maeng</p>
+                    <p class="tldr">Blocks harmful prompts, including multi-modal ones, by asking the model guard questions — zero-shot, with no extra training.</p>
+                    <div class="links">
                         <a href="https://arxiv.org/abs/2506.12299">arXiv</a>
+                        <a href="https://github.com/taegyeong-lee/QGuard-Question-based-Zero-shot-Guard-for-Multi-modal-LLM-Safety">Code</a>
                     </div>
-                    <p class="paper-desc">
-                        This paper proposes a simple yet effective question prompting method to block harmful prompts, including multi-modal ones, in a zero-shot and robust manner.
-                    </p>
                 </div>
-            </div>
-
-            <!-- Paper 4: MaKD -->
-            <div class="paper-card">
-                <div class="paper-thumb">
-                    <img src="images/kd.png" alt="MaKD">
-                </div>
-                <div class="paper-content">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2501.13341">Multi-aspect Knowledge Distillation with Large Language Model</a>
-                    </div>
-                    <div class="paper-authors">
-                        <strong>Taegyeong Lee</strong><sup>*</sup>,
-                        Jinsik Bang<sup>*</sup>, Soyeong Kwon, Taehwan Kim
-                    </div>
-                    <div class="paper-venue">CVPR 2025 Workshop (The 12th Workshop on Fine-Grained Visual Categorization)</div>
-                    <div class="paper-links">
-                        <a href="https://github.com/taegyeong-lee/MaKD">github</a>
+            </article>
+            <article class="paper">
+                <div>
+                    <p class="venue">CVPR 2025 Workshop · FGVC</p>
+                    <h3><a href="https://arxiv.org/abs/2501.13341">Multi-aspect Knowledge Distillation with Large Language Model</a></h3>
+                    <p class="authors"><b>Taegyeong Lee</b>*, Jinsik Bang*, Soyeong Kwon, Taehwan Kim</p>
+                    <p class="tldr">Uses an MLLM to distill both visual and abstract aspects into vision models, improving performance across tasks.</p>
+                    <div class="links">
                         <a href="https://arxiv.org/abs/2501.13341">arXiv</a>
+                        <a href="https://github.com/taegyeong-lee/MaKD">Code</a>
                     </div>
-                    <p class="paper-desc">
-                        We introduce a multi-aspect knowledge distillation method using MLLMs to enhance vision models by learning both visual and abstract aspects, improving performance across tasks.
-                    </p>
                 </div>
-            </div>
-
-            <!-- Paper 5: ICCV -->
-            <div class="paper-card">
-                <div class="paper-thumb">
-                    <img src="images/iccv.png" alt="Sound to Image">
-                </div>
-                <div class="paper-content">
-                    <div class="paper-title">
-                        <a href="https://arxiv.org/abs/2309.02405">Generating Realistic Images from In-the-wild Sounds</a>
-                    </div>
-                    <div class="paper-authors">
-                        <strong>Taegyeong Lee</strong>,
-                        Jeonghun Kang, Hyeonyu Kim, Taehwan Kim
-                    </div>
-                    <div class="paper-venue">ICCV 2023</div>
-                    <div class="paper-links">
-                        <a href="https://github.com/taegyeong-lee/Generating-Realistic-Images-from-In-the-wild-Sounds">github</a>
+            </article>
+            <article class="paper">
+                <div>
+                    <p class="venue">ICCV 2023</p>
+                    <h3><a href="lee2023generating.html">Generating Realistic Images from In-the-wild Sounds</a></h3>
+                    <p class="authors"><b>Taegyeong Lee</b>, Jeonghun Kang, Hyeonyu Kim, Taehwan Kim</p>
+                    <p class="tldr">A diffusion-based model that turns real-world sounds into images using audio captioning, attention, and CLIP-based optimization.</p>
+                    <div class="links">
+                        <a href="lee2023generating.html">Project</a>
                         <a href="https://arxiv.org/abs/2309.02405">arXiv</a>
+                        <a href="https://github.com/taegyeong-lee/Generating-Realistic-Images-from-In-the-wild-Sounds">Code</a>
                     </div>
-                    <p class="paper-desc">
-                        We propose a diffusion-based model that generates images from wild sounds using audio captioning, attention mechanisms, and CLIP-based optimization, achieving superior results.
-                    </p>
                 </div>
-            </div>
-
-            <!-- Paper 6: KCI -->
-            <div class="paper-card">
-                <div class="paper-thumb">
-                    <img src="images/kci.png" alt="Emotional Face">
+            </article>
+            <article class="paper">
+                <div>
+                    <p class="venue">Journal of Korea Multimedia Society · 2023 · Outstanding Paper Award</p>
+                    <h3>Generating Emotional Face Images using Audio Information for Sensory Substitution</h3>
+                    <p class="authors"><b>Taegyeong Lee</b>, Hyerin Uhm, Chi Yoon Jeong, Chae-Kyu Kim</p>
+                    <p class="tldr">Generates face images optimized for sound intensity, improving V2A models for face image generation.</p>
                 </div>
-                <div class="paper-content">
-                    <div class="paper-title">Generating Emotional Face Images using Audio Information for Sensory Substitution</div>
-                    <div class="paper-authors">
-                        <strong>Taegyeong Lee</strong>,
-                        Hyerin Uhm, Chi Yoon Jeong, Chae-Kyu Kim
-                    </div>
-                    <div class="paper-venue">Journal of Korea Multimedia Society, 2023 (Outstanding Paper Award)</div>
-                    <p class="paper-desc">
-                        We propose a method to generate images optimized for sound intensity, enhancing V2A models for improved face image generation.
-                    </p>
+            </article>
+            <article class="paper">
+                <div>
+                    <p class="venue">Korea Multimedia Society Conference · 2021 · AI Capstone Grand Prize</p>
+                    <h3>An Enhanced Model of Face Reenactment and Transformation Models based on Head Pose Vector</h3>
+                    <p class="authors"><b>Taegyeong Lee</b>, Gyubin Park, HyeJin Seo, Su-Hwa Jo, Chae-Kyu Kim</p>
+                    <p class="tldr">Uses dense landmarks for accurate head-pose estimation, producing more natural face synthesis than existing methods.</p>
                 </div>
-            </div>
-
-            <!-- Paper 7: KCI2 -->
-            <div class="paper-card">
-                <div class="paper-thumb">
-                    <img src="images/kci2.png" alt="Face Reenactment">
+            </article>
                 </div>
-                <div class="paper-content">
-                    <div class="paper-title">An enhanced model of Face Reenactment and Transformation Models based on Head pose vector</div>
-                    <div class="paper-authors">
-                        <strong>Taegyeong Lee</strong>,
-                        Gyubin Park, HyeJin Seo, Su-Hwa Jo, Chae-Kyu Kim
-                    </div>
-                    <div class="paper-venue">Conference of Korea Multimedia Society, 2021 (AI Capstone Design Grand Prize)</div>
-                    <p class="paper-desc">
-                        We propose a face synthesis method using dense landmarks for accurate head pose estimation, yielding more natural results than existing methods.
-                    </p>
+            </section>
+
+            <section>
+                <h2>Academic Activities &amp; Awards</h2>
+                <div class="card">
+                <div class="item row"><span class="year">President</span><p>FinStart</p></div>
+                <div class="item row"><span class="year">Reviewer</span><p>ICLR 2024–2027, ICML 2027, NeurIPS 2026, CVPR 2026</p></div>
+                <div class="item row"><span class="year">2022</span><p>Excellent Paper Award, Korea Multimedia Society</p></div>
+                <div class="item row"><span class="year">2021</span><p>Grand Prize, AI Capstone Design Competition, KMMS Fall Conference</p></div>
+                <div class="item row"><span class="year">2017</span><p>Grand Prize, Pukyong National University Samsung SST/SW Contest</p></div>
+                <div class="item row"><span class="year">Club</span><p>Best Club Award, MCS Club, Pukyong National University</p></div>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <div class="divider"></div>
-
-        <!-- Academic Activities -->
-        <section class="activities-section">
-            <h2 class="section-title">Academic Activities / Awards</h2>
-
-            <div class="activity-group">
-                <div class="activity-label">Reviewer</div>
-                <div class="reviewer-tags">
-                    <span class="reviewer-tag">ICPR 2024</span>
-                    <span class="reviewer-tag">ICLR 2024</span>
-                    <span class="reviewer-tag">ICLR 2025</span>
-                    <span class="reviewer-tag">ICLR 2026</span>
-                    <span class="reviewer-tag">CVPR 2026</span>
-                    <span class="reviewer-tag">ECCV 2026</span>
-                    <span class="reviewer-tag">ICLR 2026 RSI Workshop</span>
-                    <span class="reviewer-tag">CVPR 2026 FGVC Workshop</span>
-                </div>
-            </div>
-
-            <div class="activity-group">
-                <div class="activity-label">Awards</div>
-                <ul class="awards-list">
-                    <li>Excellent Paper Award, Korea Multimedia Society, Nov. 18, 2022</li>
-                    <li>Grand Prize, AI Capstone Design Competition, Korea Multimedia Society Fall Conference, Nov. 26, 2021</li>
-                    <li>Grand Prize, Pukyong National University Samsung SST/SW Contest, May 30, 2017</li>
-                    <li>Best Club Award, MCS Club, Pukyong National University</li>
-                </ul>
-            </div>
-        </section>
-
-        <div class="divider"></div>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <p>&copy; 2025 Taegyeong Lee. All rights reserved.</p>
-        </footer>
+            <footer>&copy; 2026 Taegyeong Lee</footer>
+        </main>
     </div>
 
 </body>
